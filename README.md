@@ -5,6 +5,10 @@ Excel workbook ready for accounting. Invoices with problems are flagged for revi
 
 ![CI](../../actions/workflows/ci.yml/badge.svg)
 
+![Demo](docs/demo.gif)
+
+*Demo of the project running. Full-quality video: [docs/demo.mp4](docs/demo.mp4)*
+
 Replaces hours of manual data entry: invoice number, dates, totals, tax and every line item, from any number of PDFs.
 
 ## Demo
